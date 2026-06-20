@@ -1,0 +1,113 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Admin Panel</title>
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+<body>
+
+<div class="container">
+
+    <!-- Sidebar -->
+    <aside class="sidebar">
+        <h2>Admin Panel</h2>
+
+        <ul>
+            <li><a href="#"><i class="fas fa-home"></i> Dashboard</a></li>
+            <li><a href="#"><i class="fas fa-users"></i> Users</a></li>
+            <li><a href="#"><i class="fas fa-box"></i> Products</a></li>
+            <li><a href="#"><i class="fas fa-shopping-cart"></i> Orders</a></li>
+            <li><a href="#"><i class="fas fa-chart-line"></i> Analytics</a></li>
+            <li><a href="#"><i class="fas fa-cog"></i> Settings</a></li>
+            <li><a href="#"><i class="fas fa-sign-out-alt"></i> Logout</a></li>
+        </ul>
+    </aside>
+
+    <!-- Main Area -->
+    <main class="main">
+
+        <!-- Topbar -->
+        <header class="topbar">
+            <h1>Dashboard</h1>
+
+            <div class="admin-info">
+                <img src="https://via.placeholder.com/40" alt="Admin">
+                <span>Admin</span>
+            </div>
+        </header>
+
+        <!-- Statistics -->
+        <section class="stats">
+
+            <div class="card">
+                <h3>Total Users</h3>
+                <p>1,250</p>
+            </div>
+
+            <div class="card">
+                <h3>Total Orders</h3>
+                <p>850</p>
+            </div>
+
+            <div class="card">
+                <h3>Revenue</h3>
+                <p>$25,000</p>
+            </div>
+
+            <div class="card">
+                <h3>Products</h3>
+                <p>320</p>
+            </div>
+
+        </section>
+
+        <!-- User Table -->
+        <section class="table-container">
+            <h2>Recent Users</h2>
+
+            <table>
+                <thead>
+                    <tr>
+                        <th>ID</th>
+                        <th>Name</th>
+                        <th>Email</th>
+                        <th>Status</th>
+                    </tr>
+                </thead>
+
+                <tbody>
+                    <tr>
+                        <td>101</td>
+                        <td>John</td>
+                        <td>john@gmail.com</td>
+                        <td>Active</td>
+                    </tr>
+
+                    <tr>
+                        <td>102</td>
+                        <td>Emma</td>
+                        <td>emma@gmail.com</td>
+                        <td>Pending</td>
+                    </tr>
+
+                    <tr>
+                        <td>103</td>
+                        <td>David</td>
+                        <td>david@gmail.com</td>
+                        <td>Active</td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+
+    </main>
+
+</div>
+
+</body>
+</html>
